@@ -1,0 +1,9 @@
+# DBM 400 - Student 1
+# PostgreSQL Client Authentication
+
+# Local peer authentication
+local   all             postgres    peer map=dbm_peer_map
+
+# SSL connections to the project database
+hostssl proj1_health    all         127.0.0.1/32    scram-sha-256
+hostssl proj1_health    all         ::1/128         scram-sha-256
