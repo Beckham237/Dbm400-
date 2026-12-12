@@ -1,0 +1,5 @@
+# DBM 400 
+# PostgreSQL OS User Mapping
+
+# MAPNAME       SYSTEM-USERNAME       DATABASE-USERNAME
+dbm_peer_map    postgres              postgres
